@@ -1,0 +1,10 @@
+{
+    "john": {
+        "phone": "123456789",
+        "email": "john@gmail.com"
+    },
+    "marry": {
+        "phone": "1234567890",
+        "email": "marry@gmail.com"
+    }
+}
